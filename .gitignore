@@ -1,0 +1,17 @@
+# C++ build files
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.out
+*.gch
+*.pch
+
+# VS Code
+.vscode/
+
+# لو مش عايز تتجاهل tasks.json امسح السطر اللي فوق واستخدم ده بدله:
+# .vscode/*
+# !.vscode/tasks.json
+# !.vscode/launch.json
