@@ -1,6 +1,7 @@
 #include<iostream>
 #include<vector>
 #include<array>
+#include<cmath>
 using namespace std;
 
 
@@ -60,10 +61,20 @@ array<int,11> binary_to_octal(const array<bool, 32>& bits)
     return octal;
 }
 
+int octal_to_decimal(array<int,11>& octal)
+{
+    unsigned int unsigned_decimal_number = 0;
+    for (int i = 0; i < 11; i++)
+    {
+        unsigned_decimal_number+=(octal[i]*((int)pow(8,10-i)));
+    }
+    return unsigned_decimal_number;
+}
+
 int main()
 {
     int x;
-    cout<<"enter a number";
+    cout<<"enter a number: ";
     cin>>x;
     array<int,11> octal_from_decimal=decimal_to_octal(x);
     cout<<"octal_from_decimal\n";
@@ -86,5 +97,8 @@ int main()
         cout<<digit;
     }
     cout<<"\n";
+    int d=octal_to_decimal(octal_from_binary);
+    cout<<"decimal from octal\n";
+    cout<<d<<"\n";
     return 0;
 }
