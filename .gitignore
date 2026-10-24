@@ -1,17 +1,37 @@
-# C++ build files
-*.exe
-*.obj
-*.o
-*.pdb
-*.ilk
-*.out
-*.gch
-*.pch
+# ===== تجاهل كل حاجة =====
+*
 
-# VS Code
-.vscode/
+# ===== لكن اسمح بالـ C++ source & headers =====
+!*.cpp
+!*.cc
+!*.cxx
+!*.c
+!*.hpp
+!*.hh
+!*.hxx
+!*.h
+!*.h++
 
-# لو مش عايز تتجاهل tasks.json امسح السطر اللي فوق واستخدم ده بدله:
-# .vscode/*
-# !.vscode/tasks.json
-# !.vscode/launch.json
+# ===== واسمح بملفات البناء المهمة =====
+!CMakeLists.txt
+!Makefile
+!makefile
+!*.cmake
+!*.mk
+!*.pro          # Qt
+!*.pro.user     # لو محتاجها
+!meson.build
+!conanfile.txt
+!conanfile.py
+
+# ===== واسمح بملفات الإعدادات المهمة =====
+!.gitignore
+!.gitattributes
+!README*
+!LICENSE*
+!*.md
+!*.txt
+
+# ===== اسمح بالمجلدات (مهم جداً) =====
+# لازم تسمح بالمجلدات عشان Git يقدر يدخلها
+!*/
