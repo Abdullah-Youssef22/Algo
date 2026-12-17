@@ -6,8 +6,8 @@ using namespace std;
 #define ull unsigned long long
 #define endl '\n'
 #define ln '\n'
-#define int long long
 #define vll vector<ll>
+#define MOD 1000000007LL
 
 void fastIO() {
     ios_base::sync_with_stdio(false);
