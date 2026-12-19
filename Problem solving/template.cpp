@@ -3,6 +3,7 @@
 #include <algorithm>
 using namespace std;
 #define ll long long
+#define shint short int
 #define ull unsigned long long
 #define endl '\n'
 #define ln '\n'
