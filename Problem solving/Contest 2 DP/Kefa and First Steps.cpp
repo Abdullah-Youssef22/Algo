@@ -19,35 +19,7 @@ void fastIO() {
 int n;
 vll money , dp;
 ll maxSteps=1;
-/*
-ll rec(ll pos , ll steps){
 
-    int 
-    for ( i = 0; i < count; i++)
-    {
-        
-    }
-    
-    if (pos == n-1 )
-    {
-        if (money[pos]>=money[pos-1])
-        {
-            return steps+1;
-        }
-        
-        return steps;
-    }
-    
-    if (money[pos]>=money[pos-1])
-    {
-        maxSteps=max(maxSteps,steps+rec(pos+1,steps+1));
-    }
-    else{
-        maxSteps=max(maxSteps,steps+rec(pos+1,0));
-    }
-    return maxSteps;
-}
-*/
 void solve() {
     cin>>n;
     money.resize(n+1.0);
