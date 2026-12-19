@@ -9,6 +9,7 @@ using namespace std;
 #define ln '\n'
 #define vll vector<ll>
 #define MOD 1000000007LL
+#define dub double
 
 void fastIO() {
     ios_base::sync_with_stdio(false);
