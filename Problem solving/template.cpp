@@ -8,6 +8,8 @@ using namespace std;
 #define endl '\n'
 #define ln '\n'
 #define vll vector<ll>
+#define v vector
+#define p pair
 #define MOD 1000000007LL
 #define dub double
 
